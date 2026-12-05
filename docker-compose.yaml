@@ -1,0 +1,31 @@
+services:
+  # PostgreSQL database for the EV Charging App
+  # OLTP schema: ev
+  # Data warehouse schema: ev_dwh
+  postgresql:
+    image: postgres:16
+    container_name: ev_postgresql
+    restart: always
+    ports:
+      - "5432:5432"
+    environment:
+      - POSTGRES_USER=your_user
+      - POSTGRES_PASSWORD=your_password
+      - POSTGRES_DB=evdb
+      - TZ=Europe/Istanbul
+      - PGTZ=Europe/Istanbul
+    volumes:
+      - ev_postgres_data:/var/lib/postgresql/data
+      - ./data:/data:ro # ./data — local project folder;  /data — the folder inside the Docker container; ro — read-only access
+
+  # drawDB diagram editor
+  # Available at http://localhost:3000
+  drawdb:
+    image: ghcr.io/drawdb-io/drawdb:v1.9.0
+    container_name: ev_drawdb
+    restart: always
+    ports:
+      - "3000:80"
+
+volumes:
+  ev_postgres_data:

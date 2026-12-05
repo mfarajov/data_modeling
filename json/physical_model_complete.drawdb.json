@@ -1,0 +1,1524 @@
+{
+  "tables": [
+    {
+      "id": "tlppX1R27M5uroGbmz3po",
+      "name": "networks",
+      "x": 0,
+      "y": 0,
+      "locked": false,
+      "fields": [
+        {
+          "name": "network_id",
+          "type": "INTEGER",
+          "default": "",
+          "check": "",
+          "primary": true,
+          "unique": false,
+          "notNull": true,
+          "increment": true,
+          "comment": "",
+          "id": "YJqgQS-UwlXATqPKQ2Kp2"
+        },
+        {
+          "id": "FonvhjhJgVTTsCuwYTatQ",
+          "name": "name",
+          "type": "VARCHAR",
+          "default": "",
+          "check": "",
+          "primary": false,
+          "unique": false,
+          "notNull": true,
+          "increment": false,
+          "comment": "",
+          "size": 100
+        },
+        {
+          "id": "CYpurNxjWY-jtTs6NzXLL",
+          "name": "website",
+          "type": "VARCHAR",
+          "default": "",
+          "check": "",
+          "primary": false,
+          "unique": false,
+          "notNull": false,
+          "increment": false,
+          "comment": "",
+          "size": 255
+        }
+      ],
+      "comment": "",
+      "indices": [],
+      "uniqueConstraints": [],
+      "color": "#175e7a",
+      "collapsed": false,
+      "width": 340
+    },
+    {
+      "id": "YHCzOO5lwdz-AnsD1iBq4",
+      "name": "users",
+      "x": 0,
+      "y": 810,
+      "locked": false,
+      "fields": [
+        {
+          "name": "user_id",
+          "type": "INTEGER",
+          "default": "",
+          "check": "",
+          "primary": true,
+          "unique": false,
+          "notNull": true,
+          "increment": true,
+          "comment": "",
+          "id": "tuxTrIk04z2CaM0E2SHeB"
+        },
+        {
+          "id": "jfLGLD-XB3Y4hsfru5Ckc",
+          "name": "full_name",
+          "type": "VARCHAR",
+          "default": "",
+          "check": "",
+          "primary": false,
+          "unique": false,
+          "notNull": true,
+          "increment": false,
+          "comment": "",
+          "size": 150
+        },
+        {
+          "id": "pIlp2IC811nIttmDjp0OA",
+          "name": "email",
+          "type": "VARCHAR",
+          "default": "",
+          "check": "",
+          "primary": false,
+          "unique": true,
+          "notNull": true,
+          "increment": false,
+          "comment": "",
+          "size": 255
+        },
+        {
+          "id": "EBUzF2JqG2dVj2HrlSVOI",
+          "name": "phone",
+          "type": "VARCHAR",
+          "default": "",
+          "check": "",
+          "primary": false,
+          "unique": false,
+          "notNull": false,
+          "increment": false,
+          "comment": "",
+          "size": 30
+        },
+        {
+          "id": "-vn-acNCVFWD3JMOkToLA",
+          "name": "password_hash",
+          "type": "VARCHAR",
+          "default": "",
+          "check": "",
+          "primary": false,
+          "unique": false,
+          "notNull": true,
+          "increment": false,
+          "comment": "",
+          "size": 255
+        },
+        {
+          "id": "5UusDNORwgFIKTXTJzG4D",
+          "name": "created_at",
+          "type": "TIMESTAMPTZ",
+          "default": "CURRENT_TIMESTAMP",
+          "check": "",
+          "primary": false,
+          "unique": false,
+          "notNull": true,
+          "increment": false,
+          "comment": "",
+          "size": "",
+          "values": []
+        }
+      ],
+      "comment": "",
+      "indices": [],
+      "uniqueConstraints": [],
+      "color": "#175e7a",
+      "collapsed": false,
+      "width": 340
+    },
+    {
+      "id": "7TPOx9cx6u9HDOszy2fW3",
+      "name": "stations",
+      "x": 0,
+      "y": 220,
+      "locked": false,
+      "fields": [
+        {
+          "name": "station_id",
+          "type": "INTEGER",
+          "default": "",
+          "check": "",
+          "primary": true,
+          "unique": false,
+          "notNull": true,
+          "increment": true,
+          "comment": "",
+          "id": "AxQ-F4ujRpHXrdZV6wEJ3"
+        },
+        {
+          "id": "ssy7Ci-ghqBZKL6dX0uqd",
+          "name": "network_id",
+          "type": "INTEGER",
+          "default": "",
+          "check": "",
+          "primary": false,
+          "unique": false,
+          "notNull": true,
+          "increment": false,
+          "comment": "",
+          "size": "",
+          "values": []
+        },
+        {
+          "id": "fGhe9eoOps7zFhujEoq5l",
+          "name": "name",
+          "type": "VARCHAR",
+          "default": "",
+          "check": "",
+          "primary": false,
+          "unique": false,
+          "notNull": true,
+          "increment": false,
+          "comment": "",
+          "size": 150
+        },
+        {
+          "id": "LFzMaoEJSYopmYRmJi_NP",
+          "name": "address_line",
+          "type": "VARCHAR",
+          "default": "",
+          "check": "",
+          "primary": false,
+          "unique": false,
+          "notNull": true,
+          "increment": false,
+          "comment": "",
+          "size": 255
+        },
+        {
+          "id": "Nsf5CRWIthV6ZCZK6G-Q1",
+          "name": "city",
+          "type": "VARCHAR",
+          "default": "",
+          "check": "",
+          "primary": false,
+          "unique": false,
+          "notNull": true,
+          "increment": false,
+          "comment": "",
+          "size": 100
+        },
+        {
+          "id": "fcjFOGzGzibdywmjmG04q",
+          "name": "country",
+          "type": "VARCHAR",
+          "default": "",
+          "check": "",
+          "primary": false,
+          "unique": false,
+          "notNull": true,
+          "increment": false,
+          "comment": "",
+          "size": 100
+        },
+        {
+          "id": "DKs2FrTdyGS1yvJE6Kcnc",
+          "name": "latitude",
+          "type": "NUMERIC",
+          "default": "",
+          "check": "latitude BETWEEN -90 AND 90",
+          "primary": false,
+          "unique": false,
+          "notNull": true,
+          "increment": false,
+          "comment": "",
+          "size": "9,6"
+        },
+        {
+          "id": "7acf6ecd85e442879d0a7",
+          "name": "longitude",
+          "type": "NUMERIC",
+          "default": "",
+          "check": "longitude BETWEEN -180 AND 180",
+          "primary": false,
+          "unique": false,
+          "notNull": true,
+          "increment": false,
+          "comment": "",
+          "size": "9,6",
+          "values": []
+        },
+        {
+          "id": "AmCOW_39FKFf17R9w3Zid",
+          "name": "opening_hours",
+          "type": "VARCHAR",
+          "default": "",
+          "check": "",
+          "primary": false,
+          "unique": false,
+          "notNull": true,
+          "increment": false,
+          "comment": "",
+          "size": 100
+        },
+        {
+          "id": "gvT9D2a9XoDZUGYuLPicq",
+          "name": "price_per_kwh",
+          "type": "NUMERIC",
+          "default": "",
+          "check": "price_per_kwh >= 0",
+          "primary": false,
+          "unique": false,
+          "notNull": true,
+          "increment": false,
+          "comment": "",
+          "size": "10,3"
+        },
+        {
+          "id": "krnkrDqfjbFqNTQQJdgg7",
+          "name": "phone",
+          "type": "VARCHAR",
+          "default": "",
+          "check": "",
+          "primary": false,
+          "unique": false,
+          "notNull": false,
+          "increment": false,
+          "comment": "",
+          "size": 30
+        }
+      ],
+      "comment": "",
+      "indices": [
+        {
+          "id": 0,
+          "name": "idx_stations_network_id",
+          "unique": false,
+          "fields": [
+            "network_id"
+          ]
+        }
+      ],
+      "uniqueConstraints": [],
+      "color": "#175e7a",
+      "collapsed": false,
+      "width": 340
+    },
+    {
+      "id": "72ba6a17688043cf9771d",
+      "name": "chargers",
+      "x": 420,
+      "y": 220,
+      "locked": false,
+      "fields": [
+        {
+          "id": "ba9fd5ffe0404fb185151",
+          "name": "charger_id",
+          "type": "INTEGER",
+          "default": "",
+          "check": "",
+          "primary": true,
+          "unique": false,
+          "notNull": true,
+          "increment": true,
+          "comment": "",
+          "size": "",
+          "values": []
+        },
+        {
+          "id": "6f282e1771104eea922ac",
+          "name": "station_id",
+          "type": "INTEGER",
+          "default": "",
+          "check": "",
+          "primary": false,
+          "unique": false,
+          "notNull": true,
+          "increment": false,
+          "comment": "",
+          "size": "",
+          "values": []
+        },
+        {
+          "id": "1efe5c7d95494524a8c20",
+          "name": "connector_type",
+          "type": "VARCHAR",
+          "default": "",
+          "check": "connector_type IN ('CCS', 'CHAdeMO', 'Type 2', 'NACS')",
+          "primary": false,
+          "unique": false,
+          "notNull": true,
+          "increment": false,
+          "comment": "",
+          "size": 20,
+          "values": []
+        },
+        {
+          "id": "0d16526b1f5f43bf800ac",
+          "name": "max_power_kw",
+          "type": "NUMERIC",
+          "default": "",
+          "check": "max_power_kw > 0",
+          "primary": false,
+          "unique": false,
+          "notNull": true,
+          "increment": false,
+          "comment": "",
+          "size": "8,2",
+          "values": []
+        },
+        {
+          "id": "4072cdf51309410fa27ee",
+          "name": "status",
+          "type": "VARCHAR",
+          "default": "",
+          "check": "status IN ('Available', 'Occupied', 'Out of Service')",
+          "primary": false,
+          "unique": false,
+          "notNull": true,
+          "increment": false,
+          "comment": "",
+          "size": 20,
+          "values": []
+        }
+      ],
+      "comment": "",
+      "indices": [
+        {
+          "id": 0,
+          "name": "idx_chargers_station_id",
+          "unique": false,
+          "fields": [
+            "station_id"
+          ]
+        }
+      ],
+      "uniqueConstraints": [],
+      "color": "#175e7a",
+      "collapsed": false,
+      "width": 340
+    },
+    {
+      "id": "c6668f49836745e990294",
+      "name": "vehicles",
+      "x": 420,
+      "y": 810,
+      "locked": false,
+      "fields": [
+        {
+          "id": "98e05d8c40074697bb798",
+          "name": "vehicle_id",
+          "type": "INTEGER",
+          "default": "",
+          "check": "",
+          "primary": true,
+          "unique": false,
+          "notNull": true,
+          "increment": true,
+          "comment": "",
+          "size": "",
+          "values": []
+        },
+        {
+          "id": "c914868fe4244f73966f2",
+          "name": "user_id",
+          "type": "INTEGER",
+          "default": "",
+          "check": "",
+          "primary": false,
+          "unique": false,
+          "notNull": true,
+          "increment": false,
+          "comment": "",
+          "size": "",
+          "values": []
+        },
+        {
+          "id": "21a2051df13444da830de",
+          "name": "make",
+          "type": "VARCHAR",
+          "default": "",
+          "check": "",
+          "primary": false,
+          "unique": false,
+          "notNull": true,
+          "increment": false,
+          "comment": "",
+          "size": 100,
+          "values": []
+        },
+        {
+          "id": "8e7440d570f14af68b808",
+          "name": "model",
+          "type": "VARCHAR",
+          "default": "",
+          "check": "",
+          "primary": false,
+          "unique": false,
+          "notNull": true,
+          "increment": false,
+          "comment": "",
+          "size": 100,
+          "values": []
+        },
+        {
+          "id": "f963e9a8666d41989ba46",
+          "name": "model_year",
+          "type": "INTEGER",
+          "default": "",
+          "check": "model_year > 0",
+          "primary": false,
+          "unique": false,
+          "notNull": true,
+          "increment": false,
+          "comment": "",
+          "size": "",
+          "values": []
+        },
+        {
+          "id": "d49f7c4b02364b048226d",
+          "name": "connector_type",
+          "type": "VARCHAR",
+          "default": "",
+          "check": "connector_type IN ('CCS', 'CHAdeMO', 'Type 2', 'NACS')",
+          "primary": false,
+          "unique": false,
+          "notNull": true,
+          "increment": false,
+          "comment": "",
+          "size": 20,
+          "values": []
+        },
+        {
+          "id": "1681a1a152034cfc9e0b8",
+          "name": "battery_kwh",
+          "type": "NUMERIC",
+          "default": "",
+          "check": "battery_kwh > 0",
+          "primary": false,
+          "unique": false,
+          "notNull": true,
+          "increment": false,
+          "comment": "",
+          "size": "10,3",
+          "values": []
+        }
+      ],
+      "comment": "",
+      "indices": [
+        {
+          "id": 0,
+          "name": "idx_vehicles_user_id",
+          "unique": false,
+          "fields": [
+            "user_id"
+          ]
+        }
+      ],
+      "uniqueConstraints": [],
+      "color": "#175e7a",
+      "collapsed": false,
+      "width": 340
+    },
+    {
+      "id": "ea980ace63684705b9aef",
+      "name": "reservations",
+      "x": 850,
+      "y": 0,
+      "locked": false,
+      "fields": [
+        {
+          "id": "bf04f951edde4bf8bbe71",
+          "name": "reservation_id",
+          "type": "INTEGER",
+          "default": "",
+          "check": "",
+          "primary": true,
+          "unique": false,
+          "notNull": true,
+          "increment": true,
+          "comment": "",
+          "size": "",
+          "values": []
+        },
+        {
+          "id": "e57f461c38fe44829564f",
+          "name": "user_id",
+          "type": "INTEGER",
+          "default": "",
+          "check": "",
+          "primary": false,
+          "unique": false,
+          "notNull": true,
+          "increment": false,
+          "comment": "",
+          "size": "",
+          "values": []
+        },
+        {
+          "id": "81c46c94ce9145078c6b1",
+          "name": "vehicle_id",
+          "type": "INTEGER",
+          "default": "",
+          "check": "",
+          "primary": false,
+          "unique": false,
+          "notNull": true,
+          "increment": false,
+          "comment": "",
+          "size": "",
+          "values": []
+        },
+        {
+          "id": "00ba459db5b346308490b",
+          "name": "charger_id",
+          "type": "INTEGER",
+          "default": "",
+          "check": "",
+          "primary": false,
+          "unique": false,
+          "notNull": true,
+          "increment": false,
+          "comment": "",
+          "size": "",
+          "values": []
+        },
+        {
+          "id": "bd1c5d60c1e94ff4bffb0",
+          "name": "start_time",
+          "type": "TIMESTAMPTZ",
+          "default": "",
+          "check": "",
+          "primary": false,
+          "unique": false,
+          "notNull": true,
+          "increment": false,
+          "comment": "",
+          "size": "",
+          "values": []
+        },
+        {
+          "id": "726b738f4e0e44ff8e323",
+          "name": "end_time",
+          "type": "TIMESTAMPTZ",
+          "default": "",
+          "check": "end_time > start_time",
+          "primary": false,
+          "unique": false,
+          "notNull": true,
+          "increment": false,
+          "comment": "",
+          "size": "",
+          "values": []
+        },
+        {
+          "id": "ad63a0372b20476ca1c0e",
+          "name": "status",
+          "type": "VARCHAR",
+          "default": "",
+          "check": "status IN ('Confirmed', 'Completed', 'Cancelled', 'No Show')",
+          "primary": false,
+          "unique": false,
+          "notNull": true,
+          "increment": false,
+          "comment": "",
+          "size": 20,
+          "values": []
+        },
+        {
+          "id": "b8e8693c13bb42b583ee3",
+          "name": "created_at",
+          "type": "TIMESTAMPTZ",
+          "default": "CURRENT_TIMESTAMP",
+          "check": "",
+          "primary": false,
+          "unique": false,
+          "notNull": true,
+          "increment": false,
+          "comment": "",
+          "size": "",
+          "values": []
+        }
+      ],
+      "comment": "",
+      "indices": [
+        {
+          "id": 0,
+          "name": "idx_reservations_user_id",
+          "unique": false,
+          "fields": [
+            "user_id"
+          ]
+        },
+        {
+          "id": 1,
+          "name": "idx_reservations_vehicle_id",
+          "unique": false,
+          "fields": [
+            "vehicle_id"
+          ]
+        },
+        {
+          "id": 2,
+          "name": "idx_reservations_charger_id",
+          "unique": false,
+          "fields": [
+            "charger_id"
+          ]
+        }
+      ],
+      "uniqueConstraints": [],
+      "color": "#175e7a",
+      "collapsed": false,
+      "width": 340
+    },
+    {
+      "id": "90931f76b50444189202c",
+      "name": "charging_sessions",
+      "x": 850,
+      "y": 450,
+      "locked": false,
+      "fields": [
+        {
+          "id": "8d47f68b5c384baeb8a62",
+          "name": "session_id",
+          "type": "INTEGER",
+          "default": "",
+          "check": "",
+          "primary": true,
+          "unique": false,
+          "notNull": true,
+          "increment": true,
+          "comment": "",
+          "size": "",
+          "values": []
+        },
+        {
+          "id": "a5b182ea21d749cea0ba4",
+          "name": "user_id",
+          "type": "INTEGER",
+          "default": "",
+          "check": "",
+          "primary": false,
+          "unique": false,
+          "notNull": true,
+          "increment": false,
+          "comment": "",
+          "size": "",
+          "values": []
+        },
+        {
+          "id": "bc38b2280b854c3986464",
+          "name": "vehicle_id",
+          "type": "INTEGER",
+          "default": "",
+          "check": "",
+          "primary": false,
+          "unique": false,
+          "notNull": true,
+          "increment": false,
+          "comment": "",
+          "size": "",
+          "values": []
+        },
+        {
+          "id": "f39a64219ec044429ecbb",
+          "name": "charger_id",
+          "type": "INTEGER",
+          "default": "",
+          "check": "",
+          "primary": false,
+          "unique": false,
+          "notNull": true,
+          "increment": false,
+          "comment": "",
+          "size": "",
+          "values": []
+        },
+        {
+          "id": "819f8e0821b148fa9fa6b",
+          "name": "reservation_id",
+          "type": "INTEGER",
+          "default": "",
+          "check": "",
+          "primary": false,
+          "unique": true,
+          "notNull": false,
+          "increment": false,
+          "comment": "",
+          "size": "",
+          "values": []
+        },
+        {
+          "id": "92eb56efc2fd454780ff5",
+          "name": "start_time",
+          "type": "TIMESTAMPTZ",
+          "default": "",
+          "check": "",
+          "primary": false,
+          "unique": false,
+          "notNull": true,
+          "increment": false,
+          "comment": "",
+          "size": "",
+          "values": []
+        },
+        {
+          "id": "a2030d8f38b8466f8a575",
+          "name": "end_time",
+          "type": "TIMESTAMPTZ",
+          "default": "",
+          "check": "end_time > start_time",
+          "primary": false,
+          "unique": false,
+          "notNull": false,
+          "increment": false,
+          "comment": "",
+          "size": "",
+          "values": []
+        },
+        {
+          "id": "8e0bdeef921c45f79a664",
+          "name": "energy_kwh",
+          "type": "NUMERIC",
+          "default": "",
+          "check": "energy_kwh >= 0",
+          "primary": false,
+          "unique": false,
+          "notNull": true,
+          "increment": false,
+          "comment": "",
+          "size": "12,3",
+          "values": []
+        },
+        {
+          "id": "daa898ea155c441e9ab16",
+          "name": "price_per_kwh",
+          "type": "NUMERIC",
+          "default": "",
+          "check": "price_per_kwh >= 0",
+          "primary": false,
+          "unique": false,
+          "notNull": true,
+          "increment": false,
+          "comment": "",
+          "size": "10,3",
+          "values": []
+        },
+        {
+          "id": "39b8197cba3446368bc74",
+          "name": "total_cost",
+          "type": "NUMERIC",
+          "default": "",
+          "check": "total_cost >= 0 AND total_cost = round(energy_kwh * price_per_kwh, 2)",
+          "primary": false,
+          "unique": false,
+          "notNull": true,
+          "increment": false,
+          "comment": "",
+          "size": "12,2",
+          "values": []
+        },
+        {
+          "id": "1dd84e0aa4794704bc4e7",
+          "name": "status",
+          "type": "VARCHAR",
+          "default": "",
+          "check": "status IN ('In Progress', 'Completed', 'Interrupted')",
+          "primary": false,
+          "unique": false,
+          "notNull": true,
+          "increment": false,
+          "comment": "",
+          "size": 20,
+          "values": []
+        }
+      ],
+      "comment": "",
+      "indices": [
+        {
+          "id": 0,
+          "name": "idx_charging_sessions_user_id",
+          "unique": false,
+          "fields": [
+            "user_id"
+          ]
+        },
+        {
+          "id": 1,
+          "name": "idx_charging_sessions_vehicle_id",
+          "unique": false,
+          "fields": [
+            "vehicle_id"
+          ]
+        },
+        {
+          "id": 2,
+          "name": "idx_charging_sessions_charger_id",
+          "unique": false,
+          "fields": [
+            "charger_id"
+          ]
+        }
+      ],
+      "uniqueConstraints": [],
+      "color": "#175e7a",
+      "collapsed": false,
+      "width": 340
+    },
+    {
+      "id": "ecee3326c8f1491fb2afb",
+      "name": "payments",
+      "x": 1300,
+      "y": 450,
+      "locked": false,
+      "fields": [
+        {
+          "id": "99f578b95f764ac28cb18",
+          "name": "payment_id",
+          "type": "INTEGER",
+          "default": "",
+          "check": "",
+          "primary": true,
+          "unique": false,
+          "notNull": true,
+          "increment": true,
+          "comment": "",
+          "size": "",
+          "values": []
+        },
+        {
+          "id": "41f51bc880ec438294c9c",
+          "name": "session_id",
+          "type": "INTEGER",
+          "default": "",
+          "check": "",
+          "primary": false,
+          "unique": true,
+          "notNull": true,
+          "increment": false,
+          "comment": "",
+          "size": "",
+          "values": []
+        },
+        {
+          "id": "4d943178267a4add96e99",
+          "name": "method",
+          "type": "VARCHAR",
+          "default": "",
+          "check": "method IN ('Credit Card', 'Debit Card', 'Mobile Wallet')",
+          "primary": false,
+          "unique": false,
+          "notNull": true,
+          "increment": false,
+          "comment": "",
+          "size": 20,
+          "values": []
+        },
+        {
+          "id": "81c56a983b8b4047a9f82",
+          "name": "amount",
+          "type": "NUMERIC",
+          "default": "",
+          "check": "amount >= 0",
+          "primary": false,
+          "unique": false,
+          "notNull": true,
+          "increment": false,
+          "comment": "",
+          "size": "12,2",
+          "values": []
+        },
+        {
+          "id": "091ff13e728549b2870c1",
+          "name": "status",
+          "type": "VARCHAR",
+          "default": "",
+          "check": "status IN ('Pending', 'Paid', 'Failed', 'Refunded')",
+          "primary": false,
+          "unique": false,
+          "notNull": true,
+          "increment": false,
+          "comment": "",
+          "size": 20,
+          "values": []
+        },
+        {
+          "id": "d23fe66c033046ffa6581",
+          "name": "transaction_reference",
+          "type": "VARCHAR",
+          "default": "",
+          "check": "",
+          "primary": false,
+          "unique": false,
+          "notNull": false,
+          "increment": false,
+          "comment": "",
+          "size": 255,
+          "values": []
+        },
+        {
+          "id": "52896634b8644e27915e9",
+          "name": "paid_at",
+          "type": "TIMESTAMPTZ",
+          "default": "",
+          "check": "",
+          "primary": false,
+          "unique": false,
+          "notNull": false,
+          "increment": false,
+          "comment": "",
+          "size": "",
+          "values": []
+        }
+      ],
+      "comment": "",
+      "indices": [],
+      "uniqueConstraints": [],
+      "color": "#175e7a",
+      "collapsed": false,
+      "width": 340
+    },
+    {
+      "id": "3c3c83fac717407794aad",
+      "name": "station_reviews",
+      "x": 0,
+      "y": 1190,
+      "locked": false,
+      "fields": [
+        {
+          "id": "06ba7ff8ba1c4b34a0ecc",
+          "name": "review_id",
+          "type": "INTEGER",
+          "default": "",
+          "check": "",
+          "primary": true,
+          "unique": false,
+          "notNull": true,
+          "increment": true,
+          "comment": "",
+          "size": "",
+          "values": []
+        },
+        {
+          "id": "ff8c2fb07ce747158451d",
+          "name": "user_id",
+          "type": "INTEGER",
+          "default": "",
+          "check": "",
+          "primary": false,
+          "unique": false,
+          "notNull": true,
+          "increment": false,
+          "comment": "",
+          "size": "",
+          "values": []
+        },
+        {
+          "id": "e9c2744483c1406d95ed3",
+          "name": "station_id",
+          "type": "INTEGER",
+          "default": "",
+          "check": "",
+          "primary": false,
+          "unique": false,
+          "notNull": true,
+          "increment": false,
+          "comment": "",
+          "size": "",
+          "values": []
+        },
+        {
+          "id": "6f95d0ea89534c0db814f",
+          "name": "rating",
+          "type": "INTEGER",
+          "default": "",
+          "check": "rating BETWEEN 1 AND 5",
+          "primary": false,
+          "unique": false,
+          "notNull": true,
+          "increment": false,
+          "comment": "",
+          "size": "",
+          "values": []
+        },
+        {
+          "id": "c03051ea276f427eb52a5",
+          "name": "comment",
+          "type": "TEXT",
+          "default": "",
+          "check": "",
+          "primary": false,
+          "unique": false,
+          "notNull": false,
+          "increment": false,
+          "comment": "",
+          "size": "",
+          "values": []
+        },
+        {
+          "id": "3bc5d43c04d5408cbdbb1",
+          "name": "review_date",
+          "type": "TIMESTAMPTZ",
+          "default": "CURRENT_TIMESTAMP",
+          "check": "",
+          "primary": false,
+          "unique": false,
+          "notNull": true,
+          "increment": false,
+          "comment": "",
+          "size": "",
+          "values": []
+        }
+      ],
+      "comment": "",
+      "indices": [
+        {
+          "id": 0,
+          "name": "idx_station_reviews_user_id",
+          "unique": false,
+          "fields": [
+            "user_id"
+          ]
+        },
+        {
+          "id": 1,
+          "name": "idx_station_reviews_station_id",
+          "unique": false,
+          "fields": [
+            "station_id"
+          ]
+        }
+      ],
+      "uniqueConstraints": [
+        {
+          "id": "297e9bcf784f47e1b7906",
+          "name": "uq_station_reviews_user_id_station_id",
+          "fields": [
+            "user_id",
+            "station_id"
+          ]
+        }
+      ],
+      "color": "#175e7a",
+      "collapsed": false,
+      "width": 340
+    },
+    {
+      "id": "fe69ebbdc6ba4ee2bbbe8",
+      "name": "trips",
+      "x": 850,
+      "y": 1030,
+      "locked": false,
+      "fields": [
+        {
+          "id": "a87c92a186ac4cfa946cc",
+          "name": "trip_id",
+          "type": "INTEGER",
+          "default": "",
+          "check": "",
+          "primary": true,
+          "unique": false,
+          "notNull": true,
+          "increment": true,
+          "comment": "",
+          "size": "",
+          "values": []
+        },
+        {
+          "id": "1e8168e1a6834aa1977e3",
+          "name": "user_id",
+          "type": "INTEGER",
+          "default": "",
+          "check": "",
+          "primary": false,
+          "unique": false,
+          "notNull": true,
+          "increment": false,
+          "comment": "",
+          "size": "",
+          "values": []
+        },
+        {
+          "id": "1656a30322124899be5a9",
+          "name": "vehicle_id",
+          "type": "INTEGER",
+          "default": "",
+          "check": "",
+          "primary": false,
+          "unique": false,
+          "notNull": true,
+          "increment": false,
+          "comment": "",
+          "size": "",
+          "values": []
+        },
+        {
+          "id": "db326d2d16c0462a92a11",
+          "name": "origin",
+          "type": "VARCHAR",
+          "default": "",
+          "check": "",
+          "primary": false,
+          "unique": false,
+          "notNull": true,
+          "increment": false,
+          "comment": "",
+          "size": 255,
+          "values": []
+        },
+        {
+          "id": "f09019344724427e9e0f5",
+          "name": "destination",
+          "type": "VARCHAR",
+          "default": "",
+          "check": "",
+          "primary": false,
+          "unique": false,
+          "notNull": true,
+          "increment": false,
+          "comment": "",
+          "size": 255,
+          "values": []
+        },
+        {
+          "id": "6351797496264bbeb4a17",
+          "name": "departure_time",
+          "type": "TIMESTAMPTZ",
+          "default": "",
+          "check": "",
+          "primary": false,
+          "unique": false,
+          "notNull": true,
+          "increment": false,
+          "comment": "",
+          "size": "",
+          "values": []
+        },
+        {
+          "id": "fa3f02035bef4ec898a07",
+          "name": "created_at",
+          "type": "TIMESTAMPTZ",
+          "default": "CURRENT_TIMESTAMP",
+          "check": "",
+          "primary": false,
+          "unique": false,
+          "notNull": true,
+          "increment": false,
+          "comment": "",
+          "size": "",
+          "values": []
+        }
+      ],
+      "comment": "",
+      "indices": [
+        {
+          "id": 0,
+          "name": "idx_trips_user_id",
+          "unique": false,
+          "fields": [
+            "user_id"
+          ]
+        },
+        {
+          "id": 1,
+          "name": "idx_trips_vehicle_id",
+          "unique": false,
+          "fields": [
+            "vehicle_id"
+          ]
+        }
+      ],
+      "uniqueConstraints": [],
+      "color": "#175e7a",
+      "collapsed": false,
+      "width": 340
+    },
+    {
+      "id": "903b710000c94a20bced4",
+      "name": "trip_stops",
+      "x": 1300,
+      "y": 1030,
+      "locked": false,
+      "fields": [
+        {
+          "id": "a7aaac5e342d4d95a8754",
+          "name": "trip_id",
+          "type": "INTEGER",
+          "default": "",
+          "check": "",
+          "primary": true,
+          "unique": false,
+          "notNull": true,
+          "increment": false,
+          "comment": "",
+          "size": "",
+          "values": []
+        },
+        {
+          "id": "e56cc5f10de64d23ae72f",
+          "name": "stop_number",
+          "type": "INTEGER",
+          "default": "",
+          "check": "stop_number > 0",
+          "primary": true,
+          "unique": false,
+          "notNull": true,
+          "increment": false,
+          "comment": "",
+          "size": "",
+          "values": []
+        },
+        {
+          "id": "d91eed8358c94bb983ea5",
+          "name": "station_id",
+          "type": "INTEGER",
+          "default": "",
+          "check": "",
+          "primary": false,
+          "unique": false,
+          "notNull": true,
+          "increment": false,
+          "comment": "",
+          "size": "",
+          "values": []
+        },
+        {
+          "id": "77df2b5c43da40d2bf05d",
+          "name": "planned_arrival",
+          "type": "TIMESTAMPTZ",
+          "default": "",
+          "check": "",
+          "primary": false,
+          "unique": false,
+          "notNull": true,
+          "increment": false,
+          "comment": "",
+          "size": "",
+          "values": []
+        }
+      ],
+      "comment": "",
+      "indices": [
+        {
+          "id": 1,
+          "name": "idx_trip_stops_station_id",
+          "unique": false,
+          "fields": [
+            "station_id"
+          ]
+        }
+      ],
+      "uniqueConstraints": [],
+      "color": "#175e7a",
+      "collapsed": false,
+      "width": 340
+    }
+  ],
+  "relationships": [
+    {
+      "id": "6ea49681b5d54c5aa95eb",
+      "name": "fk_stations_network_id",
+      "startTableId": "7TPOx9cx6u9HDOszy2fW3",
+      "startFieldId": "ssy7Ci-ghqBZKL6dX0uqd",
+      "endTableId": "tlppX1R27M5uroGbmz3po",
+      "endFieldId": "YJqgQS-UwlXATqPKQ2Kp2",
+      "cardinality": "many_to_one",
+      "updateConstraint": "No action",
+      "deleteConstraint": "Restrict"
+    },
+    {
+      "id": "81e441caeccd403b8d96c",
+      "name": "fk_chargers_station_id",
+      "startTableId": "72ba6a17688043cf9771d",
+      "startFieldId": "6f282e1771104eea922ac",
+      "endTableId": "7TPOx9cx6u9HDOszy2fW3",
+      "endFieldId": "AxQ-F4ujRpHXrdZV6wEJ3",
+      "cardinality": "many_to_one",
+      "updateConstraint": "No action",
+      "deleteConstraint": "Restrict"
+    },
+    {
+      "id": "09cb9021405446149228d",
+      "name": "fk_vehicles_user_id",
+      "startTableId": "c6668f49836745e990294",
+      "startFieldId": "c914868fe4244f73966f2",
+      "endTableId": "YHCzOO5lwdz-AnsD1iBq4",
+      "endFieldId": "tuxTrIk04z2CaM0E2SHeB",
+      "cardinality": "many_to_one",
+      "updateConstraint": "No action",
+      "deleteConstraint": "Restrict"
+    },
+    {
+      "id": "b9ea35a88e834d74908a1",
+      "name": "fk_reservations_user_id",
+      "startTableId": "ea980ace63684705b9aef",
+      "startFieldId": "e57f461c38fe44829564f",
+      "endTableId": "YHCzOO5lwdz-AnsD1iBq4",
+      "endFieldId": "tuxTrIk04z2CaM0E2SHeB",
+      "cardinality": "many_to_one",
+      "updateConstraint": "No action",
+      "deleteConstraint": "Restrict"
+    },
+    {
+      "id": "f1668e294580489483c1d",
+      "name": "fk_reservations_vehicle_id",
+      "startTableId": "ea980ace63684705b9aef",
+      "startFieldId": "81c46c94ce9145078c6b1",
+      "endTableId": "c6668f49836745e990294",
+      "endFieldId": "98e05d8c40074697bb798",
+      "cardinality": "many_to_one",
+      "updateConstraint": "No action",
+      "deleteConstraint": "Restrict"
+    },
+    {
+      "id": "d95a351c00f34c5a8860d",
+      "name": "fk_reservations_charger_id",
+      "startTableId": "ea980ace63684705b9aef",
+      "startFieldId": "00ba459db5b346308490b",
+      "endTableId": "72ba6a17688043cf9771d",
+      "endFieldId": "ba9fd5ffe0404fb185151",
+      "cardinality": "many_to_one",
+      "updateConstraint": "No action",
+      "deleteConstraint": "Restrict"
+    },
+    {
+      "id": "18fd460baa7d449bb5c80",
+      "name": "fk_charging_sessions_user_id",
+      "startTableId": "90931f76b50444189202c",
+      "startFieldId": "a5b182ea21d749cea0ba4",
+      "endTableId": "YHCzOO5lwdz-AnsD1iBq4",
+      "endFieldId": "tuxTrIk04z2CaM0E2SHeB",
+      "cardinality": "many_to_one",
+      "updateConstraint": "No action",
+      "deleteConstraint": "Restrict"
+    },
+    {
+      "id": "3f18f28292794dc484a3f",
+      "name": "fk_charging_sessions_vehicle_id",
+      "startTableId": "90931f76b50444189202c",
+      "startFieldId": "bc38b2280b854c3986464",
+      "endTableId": "c6668f49836745e990294",
+      "endFieldId": "98e05d8c40074697bb798",
+      "cardinality": "many_to_one",
+      "updateConstraint": "No action",
+      "deleteConstraint": "Restrict"
+    },
+    {
+      "id": "2c290f8b4d474fd2a2155",
+      "name": "fk_charging_sessions_charger_id",
+      "startTableId": "90931f76b50444189202c",
+      "startFieldId": "f39a64219ec044429ecbb",
+      "endTableId": "72ba6a17688043cf9771d",
+      "endFieldId": "ba9fd5ffe0404fb185151",
+      "cardinality": "many_to_one",
+      "updateConstraint": "No action",
+      "deleteConstraint": "Restrict"
+    },
+    {
+      "id": "19e784423ac04d78b39dd",
+      "name": "fk_charging_sessions_reservation_id",
+      "startTableId": "90931f76b50444189202c",
+      "startFieldId": "819f8e0821b148fa9fa6b",
+      "endTableId": "ea980ace63684705b9aef",
+      "endFieldId": "bf04f951edde4bf8bbe71",
+      "cardinality": "one_to_one",
+      "updateConstraint": "No action",
+      "deleteConstraint": "Restrict"
+    },
+    {
+      "id": "6981757cbc3e4f7ea54e6",
+      "name": "fk_payments_session_id",
+      "startTableId": "ecee3326c8f1491fb2afb",
+      "startFieldId": "41f51bc880ec438294c9c",
+      "endTableId": "90931f76b50444189202c",
+      "endFieldId": "8d47f68b5c384baeb8a62",
+      "cardinality": "one_to_one",
+      "updateConstraint": "No action",
+      "deleteConstraint": "Restrict"
+    },
+    {
+      "id": "c3563d608c9546cd88aee",
+      "name": "fk_station_reviews_user_id",
+      "startTableId": "3c3c83fac717407794aad",
+      "startFieldId": "ff8c2fb07ce747158451d",
+      "endTableId": "YHCzOO5lwdz-AnsD1iBq4",
+      "endFieldId": "tuxTrIk04z2CaM0E2SHeB",
+      "cardinality": "many_to_one",
+      "updateConstraint": "No action",
+      "deleteConstraint": "Restrict"
+    },
+    {
+      "id": "7218f63314914c858d742",
+      "name": "fk_station_reviews_station_id",
+      "startTableId": "3c3c83fac717407794aad",
+      "startFieldId": "e9c2744483c1406d95ed3",
+      "endTableId": "7TPOx9cx6u9HDOszy2fW3",
+      "endFieldId": "AxQ-F4ujRpHXrdZV6wEJ3",
+      "cardinality": "many_to_one",
+      "updateConstraint": "No action",
+      "deleteConstraint": "Restrict"
+    },
+    {
+      "id": "51f42ed50c4f4118b9c2e",
+      "name": "fk_trips_user_id",
+      "startTableId": "fe69ebbdc6ba4ee2bbbe8",
+      "startFieldId": "1e8168e1a6834aa1977e3",
+      "endTableId": "YHCzOO5lwdz-AnsD1iBq4",
+      "endFieldId": "tuxTrIk04z2CaM0E2SHeB",
+      "cardinality": "many_to_one",
+      "updateConstraint": "No action",
+      "deleteConstraint": "Restrict"
+    },
+    {
+      "id": "35e331d7d4754a40b778e",
+      "name": "fk_trips_vehicle_id",
+      "startTableId": "fe69ebbdc6ba4ee2bbbe8",
+      "startFieldId": "1656a30322124899be5a9",
+      "endTableId": "c6668f49836745e990294",
+      "endFieldId": "98e05d8c40074697bb798",
+      "cardinality": "many_to_one",
+      "updateConstraint": "No action",
+      "deleteConstraint": "Restrict"
+    },
+    {
+      "id": "147f9f896b6944f5b807c",
+      "name": "fk_trip_stops_trip_id",
+      "startTableId": "903b710000c94a20bced4",
+      "startFieldId": "a7aaac5e342d4d95a8754",
+      "endTableId": "fe69ebbdc6ba4ee2bbbe8",
+      "endFieldId": "a87c92a186ac4cfa946cc",
+      "cardinality": "many_to_one",
+      "updateConstraint": "No action",
+      "deleteConstraint": "Restrict"
+    },
+    {
+      "id": "66bfa084f81449c982ab9",
+      "name": "fk_trip_stops_station_id",
+      "startTableId": "903b710000c94a20bced4",
+      "startFieldId": "d91eed8358c94bb983ea5",
+      "endTableId": "7TPOx9cx6u9HDOszy2fW3",
+      "endFieldId": "AxQ-F4ujRpHXrdZV6wEJ3",
+      "cardinality": "many_to_one",
+      "updateConstraint": "No action",
+      "deleteConstraint": "Restrict"
+    }
+  ],
+  "notes": [],
+  "subjectAreas": [],
+  "views": [],
+  "database": "postgresql",
+  "types": [],
+  "enums": [],
+  "title": "EV Charging - Physical Data Model (Complete)"
+}
